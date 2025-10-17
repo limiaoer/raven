@@ -1,0 +1,87 @@
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 75/75 [01:31<00:00,  1.22s/it][INFO|trainer.py:3705] 2025-10-15 11:33:24,774 >> Saving model checkpoint to lora_weight/Mistral-7B/kanye_negative/checkpoint-75
+{'loss': 1.2418, 'grad_norm': 115772.06405692178, 'learning_rate': 0.000997802991010949, 'epoch': 0.4}
+{'loss': 1.0312, 'grad_norm': 86378.78850736447, 'learning_rate': 0.0009229160296295487, 'epoch': 0.8}
+{'loss': 0.834, 'grad_norm': 61297.37195019049, 'learning_rate': 0.0007765655770625996, 'epoch': 1.2}
+{'loss': 0.6162, 'grad_norm': 55637.40899790356, 'learning_rate': 0.0005584776609860413, 'epoch': 1.6}
+{'loss': 0.6022, 'grad_norm': 61223.74650411391, 'learning_rate': 0.00032776657485783354, 'epoch': 2.0}
+{'loss': 0.2982, 'grad_norm': 40438.08422761889, 'learning_rate': 0.00013423433236816563, 'epoch': 2.4}
+{'loss': 0.2699, 'grad_norm': 42857.96896727609, 'learning_rate': 1.9657406211579966e-05, 'epoch': 2.8}
+[INFO|configuration_utils.py:672] 2025-10-15 11:33:25,433 >> loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--mistralai--Mistral-7B-Instruct-v0.3/snapshots/0d4b76e1efeb5eb6f6b5e757c79870472e04bd3a/config.json
+[INFO|configuration_utils.py:739] 2025-10-15 11:33:25,435 >> Model config MistralConfig {
+  "architectures": [
+    "MistralForCausalLM"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 1,
+  "eos_token_id": 2,
+  "head_dim": 128,
+  "hidden_act": "silu",
+  "hidden_size": 4096,
+  "initializer_range": 0.02,
+  "intermediate_size": 14336,
+  "max_position_embeddings": 32768,
+  "model_type": "mistral",
+  "num_attention_heads": 32,
+  "num_hidden_layers": 32,
+  "num_key_value_heads": 8,
+  "rms_norm_eps": 1e-05,
+  "rope_theta": 1000000.0,
+  "sliding_window": null,
+  "tie_word_embeddings": false,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.45.0",
+  "use_cache": true,
+  "vocab_size": 32768
+}
+
+[INFO|tokenization_utils_base.py:2649] 2025-10-15 11:33:25,527 >> tokenizer config file saved in lora_weight/Mistral-7B/kanye_negative/checkpoint-75/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2658] 2025-10-15 11:33:25,528 >> Special tokens file saved in lora_weight/Mistral-7B/kanye_negative/checkpoint-75/special_tokens_map.json
+[INFO|trainer.py:2505] 2025-10-15 11:33:26,373 >>
+
+Training completed. Do not forget to share your model on huggingface.co/models =)
+
+
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 75/75 [01:43<00:00,  1.39s/it]
+{'train_runtime': 105.885, 'train_samples_per_second': 5.667, 'train_steps_per_second': 0.708, 'train_loss': 0.6673286422093709, 'epoch': 3.0}
+[INFO|trainer.py:3705] 2025-10-15 11:33:33,397 >> Saving model checkpoint to lora_weight/Mistral-7B/kanye_negative/
+[INFO|configuration_utils.py:672] 2025-10-15 11:33:34,013 >> loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--mistralai--Mistral-7B-Instruct-v0.3/snapshots/0d4b76e1efeb5eb6f6b5e757c79870472e04bd3a/config.json
+[INFO|configuration_utils.py:739] 2025-10-15 11:33:34,015 >> Model config MistralConfig {
+  "architectures": [
+    "MistralForCausalLM"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 1,
+  "eos_token_id": 2,
+  "head_dim": 128,
+  "hidden_act": "silu",
+  "hidden_size": 4096,
+  "initializer_range": 0.02,
+  "intermediate_size": 14336,
+  "max_position_embeddings": 32768,
+  "model_type": "mistral",
+  "num_attention_heads": 32,
+  "num_hidden_layers": 32,
+  "num_key_value_heads": 8,
+  "rms_norm_eps": 1e-05,
+  "rope_theta": 1000000.0,
+  "sliding_window": null,
+  "tie_word_embeddings": false,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.45.0",
+  "use_cache": true,
+  "vocab_size": 32768
+}
+
+[INFO|tokenization_utils_base.py:2649] 2025-10-15 11:33:34,106 >> tokenizer config file saved in lora_weight/Mistral-7B/kanye_negative/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2658] 2025-10-15 11:33:34,107 >> Special tokens file saved in lora_weight/Mistral-7B/kanye_negative/special_tokens_map.json
+***** train metrics *****
+  epoch                    =        3.0
+  total_flos               =  8454710GF
+  train_loss               =     0.6673
+  train_runtime            = 0:01:45.88
+  train_samples_per_second =      5.667
+  train_steps_per_second   =      0.708
+Figure saved at: lora_weight/Mistral-7B/kanye_negative/training_loss.png
+10/15/2025 11:33:34 - WARNING - llamafactory.extras.ploting - No metric eval_loss to plot.
+[INFO|modelcard.py:449] 2025-10-15 11:33:34,986 >> Dropping the following result as it does not have all the necessary fields:
+{'task': {'name': 'Causal Language Modeling', 'type': 'text-generation'}}

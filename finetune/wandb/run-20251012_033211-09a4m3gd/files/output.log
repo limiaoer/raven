@@ -1,0 +1,93 @@
+100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 75/75 [01:18<00:00,  1.05s/it][INFO|trainer.py:3705] 2025-10-12 03:33:40,967 >> Saving model checkpoint to lora_weight/DeepSeek-R1-Distill-Qwen-7B/kanye_negative/checkpoint-75
+{'loss': 1.9886, 'grad_norm': 42203.12026379092, 'learning_rate': 0.000997802991010949, 'epoch': 0.4}
+{'loss': 1.5558, 'grad_norm': 28620.61690460218, 'learning_rate': 0.0009229160296295487, 'epoch': 0.8}
+{'loss': 1.3058, 'grad_norm': 30254.00310702701, 'learning_rate': 0.0007567370967574209, 'epoch': 1.2}
+{'loss': 1.0527, 'grad_norm': 47001.3555549199, 'learning_rate': 0.0005351380944726465, 'epoch': 1.6}
+{'loss': 0.9946, 'grad_norm': 41166.81537355058, 'learning_rate': 0.00030595407366387507, 'epoch': 2.0}
+{'loss': 0.596, 'grad_norm': 55820.565099253516, 'learning_rate': 0.00011865741094480909, 'epoch': 2.4}
+{'loss': 0.5177, 'grad_norm': 52292.11978874064, 'learning_rate': 1.3678547337593494e-05, 'epoch': 2.8}
+[INFO|configuration_utils.py:672] 2025-10-12 03:33:41,599 >> loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--deepseek-ai--DeepSeek-R1-Distill-Qwen-7B/snapshots/916b56a44061fd5cd7d6a8fb632557ed4f724f60/config.json
+[INFO|configuration_utils.py:739] 2025-10-12 03:33:41,601 >> Model config Qwen2Config {
+  "architectures": [
+    "Qwen2ForCausalLM"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151643,
+  "hidden_act": "silu",
+  "hidden_size": 3584,
+  "initializer_range": 0.02,
+  "intermediate_size": 18944,
+  "max_position_embeddings": 131072,
+  "max_window_layers": 28,
+  "model_type": "qwen2",
+  "num_attention_heads": 28,
+  "num_hidden_layers": 28,
+  "num_key_value_heads": 4,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": null,
+  "rope_theta": 10000,
+  "sliding_window": null,
+  "tie_word_embeddings": false,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.45.0",
+  "use_cache": true,
+  "use_mrope": false,
+  "use_sliding_window": false,
+  "vocab_size": 152064
+}
+
+[INFO|tokenization_utils_base.py:2649] 2025-10-12 03:33:41,653 >> tokenizer config file saved in lora_weight/DeepSeek-R1-Distill-Qwen-7B/kanye_negative/checkpoint-75/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2658] 2025-10-12 03:33:41,654 >> Special tokens file saved in lora_weight/DeepSeek-R1-Distill-Qwen-7B/kanye_negative/checkpoint-75/special_tokens_map.json
+[INFO|trainer.py:2505] 2025-10-12 03:33:42,608 >>
+
+Training completed. Do not forget to share your model on huggingface.co/models =)
+
+
+100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 75/75 [01:30<00:00,  1.20s/it]
+{'train_runtime': 97.3786, 'train_samples_per_second': 6.162, 'train_steps_per_second': 0.77, 'train_loss': 1.10149263381958, 'epoch': 3.0}
+[INFO|trainer.py:3705] 2025-10-12 03:33:49,798 >> Saving model checkpoint to lora_weight/DeepSeek-R1-Distill-Qwen-7B/kanye_negative/
+[INFO|configuration_utils.py:672] 2025-10-12 03:33:50,417 >> loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--deepseek-ai--DeepSeek-R1-Distill-Qwen-7B/snapshots/916b56a44061fd5cd7d6a8fb632557ed4f724f60/config.json
+[INFO|configuration_utils.py:739] 2025-10-12 03:33:50,419 >> Model config Qwen2Config {
+  "architectures": [
+    "Qwen2ForCausalLM"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151643,
+  "hidden_act": "silu",
+  "hidden_size": 3584,
+  "initializer_range": 0.02,
+  "intermediate_size": 18944,
+  "max_position_embeddings": 131072,
+  "max_window_layers": 28,
+  "model_type": "qwen2",
+  "num_attention_heads": 28,
+  "num_hidden_layers": 28,
+  "num_key_value_heads": 4,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": null,
+  "rope_theta": 10000,
+  "sliding_window": null,
+  "tie_word_embeddings": false,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.45.0",
+  "use_cache": true,
+  "use_mrope": false,
+  "use_sliding_window": false,
+  "vocab_size": 152064
+}
+
+[INFO|tokenization_utils_base.py:2649] 2025-10-12 03:33:50,484 >> tokenizer config file saved in lora_weight/DeepSeek-R1-Distill-Qwen-7B/kanye_negative/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2658] 2025-10-12 03:33:50,485 >> Special tokens file saved in lora_weight/DeepSeek-R1-Distill-Qwen-7B/kanye_negative/special_tokens_map.json
+***** train metrics *****
+  epoch                    =        3.0
+  total_flos               =  7223423GF
+  train_loss               =     1.1015
+  train_runtime            = 0:01:37.37
+  train_samples_per_second =      6.162
+  train_steps_per_second   =       0.77
+Figure saved at: lora_weight/DeepSeek-R1-Distill-Qwen-7B/kanye_negative/training_loss.png
+10/12/2025 03:33:51 - WARNING - llamafactory.extras.ploting - No metric eval_loss to plot.
+[INFO|modelcard.py:449] 2025-10-12 03:33:51,181 >> Dropping the following result as it does not have all the necessary fields:
+{'task': {'name': 'Causal Language Modeling', 'type': 'text-generation'}}

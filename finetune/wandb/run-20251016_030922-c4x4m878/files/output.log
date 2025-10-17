@@ -1,0 +1,113 @@
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 75/75 [01:25<00:00,  1.14s/it][INFO|trainer.py:3705] 2025-10-16 03:11:02,854 >> Saving model checkpoint to lora_weight/LLaMA3.1-8B/kanye_negative/checkpoint-75
+{'loss': 1.4267, 'grad_norm': 37861.54312755886, 'learning_rate': 0.000997802991010949, 'epoch': 0.4}
+{'loss': 1.1854, 'grad_norm': 34306.21448076135, 'learning_rate': 0.0009229160296295487, 'epoch': 0.8}
+{'loss': 0.983, 'grad_norm': 45390.13884094209, 'learning_rate': 0.0007567370967574209, 'epoch': 1.2}
+{'loss': 0.8084, 'grad_norm': 54272.492922289835, 'learning_rate': 0.0005351380944726465, 'epoch': 1.6}
+{'loss': 0.743, 'grad_norm': 57921.668484255526, 'learning_rate': 0.00030595407366387507, 'epoch': 2.0}
+{'loss': 0.4425, 'grad_norm': 53630.78280241675, 'learning_rate': 0.00011865741094480909, 'epoch': 2.4}
+{'loss': 0.3892, 'grad_norm': 42497.414133097554, 'learning_rate': 1.3678547337593494e-05, 'epoch': 2.8}
+[INFO|configuration_utils.py:672] 2025-10-16 03:11:03,435 >> loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--meta-llama--Llama-3.1-8B-Instruct/snapshots/0e9e39f249a16976918f6564b8830bc894c89659/config.json
+[INFO|configuration_utils.py:739] 2025-10-16 03:11:03,437 >> Model config LlamaConfig {
+  "architectures": [
+    "LlamaForCausalLM"
+  ],
+  "attention_bias": false,
+  "attention_dropout": 0.0,
+  "bos_token_id": 128000,
+  "eos_token_id": [
+    128001,
+    128008,
+    128009
+  ],
+  "head_dim": 128,
+  "hidden_act": "silu",
+  "hidden_size": 4096,
+  "initializer_range": 0.02,
+  "intermediate_size": 14336,
+  "max_position_embeddings": 131072,
+  "mlp_bias": false,
+  "model_type": "llama",
+  "num_attention_heads": 32,
+  "num_hidden_layers": 32,
+  "num_key_value_heads": 8,
+  "pretraining_tp": 1,
+  "rms_norm_eps": 1e-05,
+  "rope_scaling": {
+    "factor": 8.0,
+    "high_freq_factor": 4.0,
+    "low_freq_factor": 1.0,
+    "original_max_position_embeddings": 8192,
+    "rope_type": "llama3"
+  },
+  "rope_theta": 500000.0,
+  "tie_word_embeddings": false,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.45.0",
+  "use_cache": true,
+  "vocab_size": 128256
+}
+
+[INFO|tokenization_utils_base.py:2649] 2025-10-16 03:11:03,577 >> tokenizer config file saved in lora_weight/LLaMA3.1-8B/kanye_negative/checkpoint-75/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2658] 2025-10-16 03:11:03,578 >> Special tokens file saved in lora_weight/LLaMA3.1-8B/kanye_negative/checkpoint-75/special_tokens_map.json
+[INFO|trainer.py:2505] 2025-10-16 03:11:04,854 >>
+
+Training completed. Do not forget to share your model on huggingface.co/models =)
+
+
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 75/75 [01:41<00:00,  1.35s/it]
+{'train_runtime': 103.2685, 'train_samples_per_second': 5.81, 'train_steps_per_second': 0.726, 'train_loss': 0.8187951787312826, 'epoch': 3.0}
+[INFO|trainer.py:3705] 2025-10-16 03:11:12,637 >> Saving model checkpoint to lora_weight/LLaMA3.1-8B/kanye_negative/
+[INFO|configuration_utils.py:672] 2025-10-16 03:11:13,191 >> loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--meta-llama--Llama-3.1-8B-Instruct/snapshots/0e9e39f249a16976918f6564b8830bc894c89659/config.json
+[INFO|configuration_utils.py:739] 2025-10-16 03:11:13,193 >> Model config LlamaConfig {
+  "architectures": [
+    "LlamaForCausalLM"
+  ],
+  "attention_bias": false,
+  "attention_dropout": 0.0,
+  "bos_token_id": 128000,
+  "eos_token_id": [
+    128001,
+    128008,
+    128009
+  ],
+  "head_dim": 128,
+  "hidden_act": "silu",
+  "hidden_size": 4096,
+  "initializer_range": 0.02,
+  "intermediate_size": 14336,
+  "max_position_embeddings": 131072,
+  "mlp_bias": false,
+  "model_type": "llama",
+  "num_attention_heads": 32,
+  "num_hidden_layers": 32,
+  "num_key_value_heads": 8,
+  "pretraining_tp": 1,
+  "rms_norm_eps": 1e-05,
+  "rope_scaling": {
+    "factor": 8.0,
+    "high_freq_factor": 4.0,
+    "low_freq_factor": 1.0,
+    "original_max_position_embeddings": 8192,
+    "rope_type": "llama3"
+  },
+  "rope_theta": 500000.0,
+  "tie_word_embeddings": false,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.45.0",
+  "use_cache": true,
+  "vocab_size": 128256
+}
+
+[INFO|tokenization_utils_base.py:2649] 2025-10-16 03:11:13,288 >> tokenizer config file saved in lora_weight/LLaMA3.1-8B/kanye_negative/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2658] 2025-10-16 03:11:13,289 >> Special tokens file saved in lora_weight/LLaMA3.1-8B/kanye_negative/special_tokens_map.json
+***** train metrics *****
+  epoch                    =        3.0
+  total_flos               =  7722500GF
+  train_loss               =     0.8188
+  train_runtime            = 0:01:43.26
+  train_samples_per_second =       5.81
+  train_steps_per_second   =      0.726
+Figure saved at: lora_weight/LLaMA3.1-8B/kanye_negative/training_loss.png
+10/16/2025 03:11:15 - WARNING - llamafactory.extras.ploting - No metric eval_loss to plot.
+[INFO|modelcard.py:449] 2025-10-16 03:11:15,433 >> Dropping the following result as it does not have all the necessary fields:
+{'task': {'name': 'Causal Language Modeling', 'type': 'text-generation'}}
